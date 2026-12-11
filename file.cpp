@@ -1,14 +1,14 @@
-// #include <iostream>
+#include <iostream>
 
-// int main() {
+int main() {
 
-//     int num1 = 0;
-//     int num2 = 0;
+    int num1 = 0;
+    int num2 = 0;
 
-//     std::cin >> num1 >> num2;
-//     std::cout << "your 2 numbers are " << num1 << " " << num2 << '\n';
-//     return 0;
-// }
+    std::cin >> num1 >> num2;
+    std::cout << "your 2 numbers are " << num1 << " " << num2 << '\n';
+    return 0;
+}
 
 
 #include <iostream>
@@ -22,3 +22,5 @@ int main() {
     std::cout << n3 << " " << n2 << " " << n1 << '\n';
     return 0; 
 }
+
+
